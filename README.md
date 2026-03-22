@@ -1,2 +1,2 @@
-# jobScanProject1009
+# jobScan
 Job Search Project
